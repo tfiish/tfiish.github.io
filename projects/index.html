@@ -467,29 +467,25 @@
 
       <details class="card" open>
         <summary class="head">
-          <h2><a class="main" href="https://1qrl.app">1QRL</a></h2>
-          <span class="chip domain">1qrl.app</span>
-          <span class="chip">Porkbun</span>
-          <span class="chip">Onespot</span>
-          <a class="repo" href="https://github.com/onespotapps/1qrl" aria-label="Repository" title="Repository">&lt;/&gt;</a>
+          <h2><a class="main" href="https://apps.apple.com/app/id6829861745">SleekSleep</a></h2>
+          <span class="chip">App Store</span>
+          <span class="chip">iPhone app</span>
+          <span class="chip">Pink Seahorse Apps</span>
+          <a class="repo" href="https://github.com/tfiish/sleeksleep" aria-label="Repository" title="Repository">&lt;/&gt;</a>
         </summary>
         <div class="body">
-          <p class="blurb">Tiny links, big QRs. A URL shortener whose short links encode into low-density QR codes that still scan from across a room.</p>
+          <p class="blurb">The sleekest sleep log for iPhone. Log your night straight to Apple Health in just a couple of taps. See your data charted beautifully—Awake Mode included.</p>
           <div class="shots">
-            <img src="img/1qrl.webp" width="1600" height="1000" alt="1QRL's home page" loading="lazy">
+            <img src="img/sleeksleep.webp" width="1600" height="1000" alt="SleekSleep's home chart, Trends' heatmap and By month, the log sheet's clock ring, and Settings, side by side" loading="lazy">
           </div>
-          <p class="stack">Next.js · React · TypeScript · Tailwind · Supabase (Postgres, auth) · Vercel, with a Vercel cron and pg_cron · ships via <code>npm run deploy</code></p>
+          <p class="stack">Swift · SwiftUI · Swift Charts · WidgetKit · App Intents · HealthKit as the only data store · no third-party code</p>
           <details class="managing">
           <summary class="label">Managing</summary>
           <ul class="manage">
-            <li>A <strong>Onespot</strong> product. Mail, legal, and routing all go through that entity; the contact address is hi@ on the domain.</li>
-            <li>Short links live at <code>1qrl.cc/</code>; the app itself is on <code>1qrl.app</code>.</li>
-            <li>Both domains at <strong>Porkbun</strong> on auto-renew.</li>
-            <li>Two <strong>Supabase</strong> projects, staging and production. A daily cron pings both so the free tier doesn't pause them.</li>
-            <li>Anonymous link creation on the home page is gated by <strong>Cloudflare Turnstile</strong>.</li>
-            <li>Auth email goes out through <strong>Resend</strong>. A weekly DMARC summary from <strong>Postmark</strong> lands in hi@.</li>
-            <li>Monthly: <strong>Supabase</strong> and <strong>Vercel</strong> usage, <strong>Resend</strong> quota, <strong>Search Console</strong>.</li>
-            <li>Sign in with <strong>Google</strong> on staging every five months or so, so Google doesn't retire the unused OAuth client.</li>
+            <li>Published under <strong>Pink Seahorse Apps</strong> (Seabird subsidiary), whose <strong>Apple Developer</strong> membership it uses. That team owns the bundle IDs and the App Group. A new release is automatic once <strong>App Review</strong> approves it.</li>
+            <li>No server, no accounts, and no analytics: sleep lives only in <strong>Apple Health</strong> on the user's iPhone.</li>
+            <li>Its privacy policy and support page live on this site, under <code>sleeksleep/</code>.</li>
+            <li>The contact address is an alias of the <strong>Outlook</strong> account.</li>
           </ul>
           </details>
         </div>
@@ -520,23 +516,29 @@
 
       <details class="card" open>
         <summary class="head">
-          <h2><a class="main" href="https://markmadness.vercel.app">Mark Madness</a></h2>
-          <span class="chip domain">markmadness.vercel.app</span>
-          <a class="repo" href="https://github.com/tfiish/markmadness" aria-label="Repository" title="Repository">&lt;/&gt;</a>
+          <h2><a class="main" href="https://1qrl.app">1QRL</a></h2>
+          <span class="chip domain">1qrl.app</span>
+          <span class="chip">Porkbun</span>
+          <span class="chip">Onespot</span>
+          <a class="repo" href="https://github.com/onespotapps/1qrl" aria-label="Repository" title="Repository">&lt;/&gt;</a>
         </summary>
         <div class="body">
-          <p class="blurb">The official portal for all things Mark Madness (private for competitors only).</p>
+          <p class="blurb">Tiny links, big QRs. A URL shortener whose short links encode into low-density QR codes that still scan from across a room.</p>
           <div class="shots">
-            <img src="img/markmadness.webp" width="1600" height="1000" alt="The Mark Madness 2026 dashboard" loading="lazy">
+            <img src="img/1qrl.webp" width="1600" height="1000" alt="1QRL's home page" loading="lazy">
           </div>
-          <p class="stack">Vite · React · TypeScript · Tailwind · shadcn/Radix · Vercel (tfiish account, Hobby plan)</p>
+          <p class="stack">Next.js · React · TypeScript · Tailwind · Supabase (Postgres, auth) · Vercel, with a Vercel cron and pg_cron · ships via <code>npm run deploy</code></p>
           <details class="managing">
           <summary class="label">Managing</summary>
           <ul class="manage">
-            <li>Backend is <strong>Lovable Cloud</strong>, which is <strong>Supabase</strong> underneath: auth, database, and edge functions. Migrations are managed centrally and never run locally.</li>
-            <li>The <strong>Vercel</strong> project is under the tfiish account, on the shared Hobby plan with some of the other projects listed here.</li>
-            <li><strong>Vercel</strong> Hobby only deploys pushes from the repo owner.</li>
-            <li>Backend credentials live in a gitignored <code>.env</code>, never in the repo.</li>
+            <li>A <strong>Onespot</strong> product. Mail, legal, and routing all go through that entity; the contact address is hi@ on the domain.</li>
+            <li>Short links live at <code>1qrl.cc/</code>; the app itself is on <code>1qrl.app</code>.</li>
+            <li>Both domains at <strong>Porkbun</strong> on auto-renew.</li>
+            <li>Two <strong>Supabase</strong> projects, staging and production. A daily cron pings both so the free tier doesn't pause them.</li>
+            <li>Anonymous link creation on the home page is gated by <strong>Cloudflare Turnstile</strong>.</li>
+            <li>Auth email goes out through <strong>Resend</strong>. A weekly DMARC summary from <strong>Postmark</strong> lands in hi@.</li>
+            <li>Monthly: <strong>Supabase</strong> and <strong>Vercel</strong> usage, <strong>Resend</strong> quota, <strong>Search Console</strong>.</li>
+            <li>Sign in with <strong>Google</strong> on staging every five months or so, so Google doesn't retire the unused OAuth client.</li>
           </ul>
           </details>
         </div>
@@ -562,6 +564,30 @@
             <li>Hosted on <strong>Vercel</strong> as static files. Every push to <code>main</code> on <strong>GitHub</strong> deploys to production; other branches get preview URLs.</li>
             <li>Content lives in a <a href="https://docs.google.com/spreadsheets/d/1q-uoxys_sKC_WBVeaUn1DbKYdn95e7KIIVZkMu3n4pk"><strong>Google Sheet</strong></a>. Its Library and Copy tabs are published to the web as CSV and fetched on every page load (via the links in <code>config.js</code>); edits show up in the web app within minutes.</li>
             <li>No data is stored or sent anywhere. A program lives only in the browser tab until it's saved as a PDF. No accounts, no analytics, no backend.</li>
+          </ul>
+          </details>
+        </div>
+      </details>
+
+      <details class="card" open>
+        <summary class="head">
+          <h2><a class="main" href="https://markmadness.vercel.app">Mark Madness</a></h2>
+          <span class="chip domain">markmadness.vercel.app</span>
+          <a class="repo" href="https://github.com/tfiish/markmadness" aria-label="Repository" title="Repository">&lt;/&gt;</a>
+        </summary>
+        <div class="body">
+          <p class="blurb">The official portal for all things Mark Madness (private for competitors only).</p>
+          <div class="shots">
+            <img src="img/markmadness.webp" width="1600" height="1000" alt="The Mark Madness 2026 dashboard" loading="lazy">
+          </div>
+          <p class="stack">Vite · React · TypeScript · Tailwind · shadcn/Radix · Vercel (tfiish account, Hobby plan)</p>
+          <details class="managing">
+          <summary class="label">Managing</summary>
+          <ul class="manage">
+            <li>Backend is <strong>Lovable Cloud</strong>, which is <strong>Supabase</strong> underneath: auth, database, and edge functions. Migrations are managed centrally and never run locally.</li>
+            <li>The <strong>Vercel</strong> project is under the tfiish account, on the shared Hobby plan with some of the other projects listed here.</li>
+            <li><strong>Vercel</strong> Hobby only deploys pushes from the repo owner.</li>
+            <li>Backend credentials live in a gitignored <code>.env</code>, never in the repo.</li>
           </ul>
           </details>
         </div>
