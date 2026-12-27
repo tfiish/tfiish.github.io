@@ -370,7 +370,7 @@
     <header>
       <div>
         <h1><span class="brand">tfiish</span> · solo side projects</h1>
-        <p class="sub">last updated <time id="updated" datetime="2026-12-05">2026-12-05</time></p>
+        <p class="sub">last updated <time id="updated" datetime="2026-12-27">2026-12-27</time></p>
       </div>
       <!-- Cycles through THEMES below. Add a theme: a :root[data-theme="…"] block above, and its name here. -->
       <button id="theme" type="button" aria-label="Switch theme">theme</button>
@@ -486,6 +486,34 @@
             <li>No server, no accounts, and no analytics: sleep lives only in <strong>Apple Health</strong> on the user's iPhone.</li>
             <li>Its privacy policy and support page live on this site, under <code>sleeksleep/</code>.</li>
             <li>The contact address is an alias of the <strong>Outlook</strong> account.</li>
+          </ul>
+          </details>
+        </div>
+      </details>
+
+      <details class="card" open>
+        <summary class="head">
+          <h2><a class="main" href="https://anatomypark.app">AnatomyPark</a></h2>
+          <span class="chip domain">anatomypark.app</span>
+          <span class="chip">Porkbun</span>
+          <span class="chip">Private preview</span>
+          <a class="repo" href="https://github.com/tfiish/anatomypark" aria-label="Repository" title="Repository">&lt;/&gt;</a>
+        </summary>
+        <div class="body">
+          <p class="blurb">A mobile-first web app for exploring and learning the entire human body in 3D, layer by layer, from the skin to the deep organs. Tap anything to see its name, or search for it. A daily quiz game is next.</p>
+          <div class="shots">
+            <img src="img/anatomypark.webp" width="1600" height="1000" alt="AnatomyPark in dark mode on four phone screens: the muscles, the nerves, the blood vessels, and the skeleton" loading="lazy">
+            <img src="img/anatomypark-close.webp" width="1600" height="1000" alt="AnatomyPark in light mode on three phone screens: the deltoid muscle selected with its name card, the brain, and the inside of the heart" loading="lazy">
+          </div>
+          <p class="stack">Vite · React · TypeScript · three.js · 3D model built with Blender and Python · Cloudflare Workers, deployed by hand with Wrangler</p>
+          <details class="managing">
+          <summary class="label">Managing</summary>
+          <ul class="manage">
+            <li>Domain at <strong>Porkbun</strong>, auto-renew on. DNS lives at <strong>Cloudflare</strong>, not Porkbun.</li>
+            <li>A private preview for now, behind one shared password. A <strong>Cloudflare</strong> Worker on the Workers Free plan asks for it before serving any file, and the bare domain redirects to <code>preview.anatomypark.app</code>.</li>
+            <li>It doesn't deploy from <strong>GitHub</strong>: building the body needs <strong>Blender</strong>, so a finished build goes up from the Mac with <code>pnpm ship:preview</code>.</li>
+            <li>No accounts, no analytics, and nothing stored but the password's cookie.</li>
+            <li>The body is adapted from open models: <a href="https://www.z-anatomy.com">Z-Anatomy</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>), BodyParts3D, © The Database Center for Life Science (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> and <a href="https://creativecommons.org/licenses/by-sa/2.1/jp/">CC BY-SA 2.1 Japan</a>), <a href="https://brainder.org/brain-for-blender">Brain for Blender</a> by Anderson M. Winkler (<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>), the University of Dundee's Cranial Nerves and Foramina (CC BY 4.0), and the Human Reference Atlas (CC BY 4.0). The pictures here are shared under CC BY-SA 4.0. The app's Credits page has the full list.</li>
           </ul>
           </details>
         </div>
